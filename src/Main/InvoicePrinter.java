@@ -1,3 +1,5 @@
+package Main;
+
 public class InvoicePrinter {
     public static String print(Invoice invoice) {
         StringBuilder sb = new StringBuilder();
